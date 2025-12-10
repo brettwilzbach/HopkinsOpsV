@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python create_presentation.py:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(where:*)",
+      "Bash(py --version)"
+    ]
+  }
+}
